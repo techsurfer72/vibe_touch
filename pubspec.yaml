@@ -1,7 +1,7 @@
-name: trackpad_pressure_heatmap
-description: A macOS app to visualize trackpad pressure data as heatmap.
+name: vibe_touch
+description: An ASMR macOS app using trackpad touch and pressure to control spatial audio effects.
 publish_to: 'none'
-version: 1.2.0+3
+version: 2.0.0+1
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
@@ -9,6 +9,13 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  just_audio: ^0.9.36
+  audio_session: ^0.1.18
+  provider: ^6.1.1
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/audio/rain_light.m4a
+    - assets/audio/rain_medium.m4a
+    - assets/audio/rain_heavy.m4a

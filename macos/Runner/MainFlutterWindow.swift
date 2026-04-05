@@ -9,9 +9,9 @@ class MainFlutterWindow: NSWindow {
         self.contentViewController = flutterViewController
         self.setFrame(windowFrame, display: true)
         
-        // 设置窗口不接受调整大小，使用固定尺寸
-        self.minSize = NSSize(width: 580, height: 520)
-        self.maxSize = NSSize(width: 580, height: 520)
+        // 设置窗口最小尺寸，允许调整大小
+        self.minSize = NSSize(width: 900, height: 600)
+        self.maxSize = NSSize(width: 1600, height: 1200)
         
         // 设置窗口标题（使用空格替代下划线）
         self.title = "Trackpad Pressure Heatmap"

@@ -89,8 +89,9 @@ public class TrackpadPressurePlugin: NSObject, FlutterPlugin {
             for touch in touches {
                 touchData.append([
                     "id": touch.identity.hash,
-                    "x": touch.normalizedPosition.x,
-                    "y": touch.normalizedPosition.y,
+                    "nx": touch.normalizedPosition.x,
+                    // 翻转 Y 轴：macOS 原点在左下，Flutter UI 原点在左上
+                    "ny": 1.0 - touch.normalizedPosition.y,
                     "pressure": event.pressure
                 ])
             }
