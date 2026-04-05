@@ -1,0 +1,14 @@
+name: trackpad_pressure_heatmap
+description: A macOS app to visualize trackpad pressure data as heatmap.
+publish_to: 'none'
+version: 1.2.0+3
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
